@@ -1,0 +1,7 @@
+food = float(input("Сколько вы тратите на еду? "))
+transport = float(input("Сколько вы тратите на транспорт? "))
+entertainment = float(input("Сколько вы тратите на равлечения? "))
+total_amount = (food + transport + entertainment)
+mid_amount = ((food + transport + entertainment) / 3)
+print(total_amount)
+print(mid_amount)
